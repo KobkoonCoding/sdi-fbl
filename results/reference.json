@@ -1,0 +1,622 @@
+[
+ {
+  "instance": [
+   "l2",
+   200
+  ],
+  "minimum": 33.50336380302047,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2",
+   201
+  ],
+  "minimum": 33.80214173576613,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2",
+   202
+  ],
+  "minimum": 34.03818477058206,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2",
+   203
+  ],
+  "minimum": 33.290257836891136,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2",
+   204
+  ],
+  "minimum": 31.66722259908795,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2",
+   205
+  ],
+  "minimum": 33.25324508367057,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2",
+   206
+  ],
+  "minimum": 34.1942941320828,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2",
+   207
+  ],
+  "minimum": 33.55656391639958,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2",
+   208
+  ],
+  "minimum": 33.00406396288227,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2",
+   209
+  ],
+  "minimum": 33.462736403592295,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   200
+  ],
+  "minimum": 113.62294293825249,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   201
+  ],
+  "minimum": 115.22080561694474,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   202
+  ],
+  "minimum": 114.22682232802364,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   203
+  ],
+  "minimum": 112.33987372613925,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   204
+  ],
+  "minimum": 112.11937791023917,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   205
+  ],
+  "minimum": 112.15755141846168,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   206
+  ],
+  "minimum": 115.06261575143992,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   207
+  ],
+  "minimum": 112.75153036113403,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   208
+  ],
+  "minimum": 113.24161245191635,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "l2hard",
+   209
+  ],
+  "minimum": 114.42020389198956,
+  "error": 0.0,
+  "quality": 0.0
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   0,
+   200
+  ],
+  "minimum": 79.27322707261132,
+  "error": 1.9461197098280536e-09,
+  "quality": 98.27586206896551,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   1,
+   200
+  ],
+  "minimum": 81.49755814756902,
+  "error": 1.1537792943272507e-10,
+  "quality": 96.55172413793103,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   2,
+   200
+  ],
+  "minimum": 72.50387738178487,
+  "error": 2.4300561562995426e-12,
+  "quality": 98.24561403508771,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   3,
+   200
+  ],
+  "minimum": 82.40328996608477,
+  "error": 9.734435479913373e-12,
+  "quality": 96.49122807017544,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   4,
+   200
+  ],
+  "minimum": 79.03655591137755,
+  "error": 1.0032863428932615e-11,
+  "quality": 89.47368421052632,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   5,
+   200
+  ],
+  "minimum": 82.57807278795606,
+  "error": 8.995471034722868e-12,
+  "quality": 94.73684210526315,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   6,
+   200
+  ],
+  "minimum": 88.82001020695081,
+  "error": 1.06439301816863e-11,
+  "quality": 96.49122807017544,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   7,
+   200
+  ],
+  "minimum": 77.20750928348706,
+  "error": 3.169020601490047e-12,
+  "quality": 92.85714285714286,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   8,
+   200
+  ],
+  "minimum": 76.56220648222794,
+  "error": 1.08690301203751e-09,
+  "quality": 98.21428571428571,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "wdbc",
+   9,
+   200
+  ],
+  "minimum": 81.23104666542127,
+  "error": 1.4921397450962104e-12,
+  "quality": 98.21428571428571,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   0,
+   200
+  ],
+  "minimum": 124.84996505255475,
+  "error": 2.5781332624319475e-10,
+  "quality": 84.61538461538461,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   1,
+   200
+  ],
+  "minimum": 113.77887582277641,
+  "error": 2.8563817977556027e-12,
+  "quality": 96.15384615384616,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   2,
+   200
+  ],
+  "minimum": 93.92542202252417,
+  "error": 4.206412995699793e-12,
+  "quality": 86.53846153846155,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   3,
+   200
+  ],
+  "minimum": 128.99633160546225,
+  "error": 2.6429347599332687e-10,
+  "quality": 92.3076923076923,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   4,
+   200
+  ],
+  "minimum": 127.1901658686619,
+  "error": 6.977529665164184e-12,
+  "quality": 86.53846153846155,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   5,
+   200
+  ],
+  "minimum": 100.26558541537281,
+  "error": 1.1112888387287967e-11,
+  "quality": 84.61538461538461,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   6,
+   200
+  ],
+  "minimum": 130.69267230310496,
+  "error": 1.2192913345643319e-11,
+  "quality": 98.07692307692307,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   7,
+   200
+  ],
+  "minimum": 138.39522282654255,
+  "error": 3.382183422218077e-12,
+  "quality": 94.23076923076923,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   8,
+   200
+  ],
+  "minimum": 109.11995421093214,
+  "error": 1.4850343177386094e-11,
+  "quality": 88.46153846153845,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "diabetes",
+   9,
+   200
+  ],
+  "minimum": 169.91190988451044,
+  "error": 1.4381384971784428e-11,
+  "quality": 96.15384615384616,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   0,
+   200
+  ],
+  "minimum": 402.30306158292905,
+  "error": 5.286437954055145e-12,
+  "quality": 64.40677966101694,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   1,
+   200
+  ],
+  "minimum": 406.4747950631323,
+  "error": 2.7853275241795927e-12,
+  "quality": 76.27118644067797,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   2,
+   200
+  ],
+  "minimum": 408.503214236972,
+  "error": 2.7284841053187847e-12,
+  "quality": 74.57627118644068,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   3,
+   200
+  ],
+  "minimum": 403.799079582788,
+  "error": 5.5138116294983774e-12,
+  "quality": 76.27118644067797,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   4,
+   200
+  ],
+  "minimum": 401.7369362118568,
+  "error": 5.3887561080046e-11,
+  "quality": 70.6896551724138,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   5,
+   200
+  ],
+  "minimum": 405.75069390786206,
+  "error": 5.002220859751105e-12,
+  "quality": 70.17543859649122,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   6,
+   200
+  ],
+  "minimum": 407.85580394020246,
+  "error": 9.094947017729282e-13,
+  "quality": 70.17543859649122,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   7,
+   200
+  ],
+  "minimum": 407.80186300374174,
+  "error": 9.663381206337363e-13,
+  "quality": 73.68421052631578,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   8,
+   200
+  ],
+  "minimum": 404.1315795163452,
+  "error": 4.888534022029489e-12,
+  "quality": 78.94736842105263,
+  "start": null
+ },
+ {
+  "instance": [
+   "exp",
+   "ilpd",
+   9,
+   200
+  ],
+  "minimum": 405.4789391119757,
+  "error": 1.7394086171407253e-11,
+  "quality": 75.43859649122807,
+  "start": null
+ },
+ {
+  "instance": [
+   "deblur",
+   "test_0001_label0"
+  ],
+  "minimum": 3.9131596576998153,
+  "error": 2.4367619033682786e-11,
+  "quality": 32.111435189133914,
+  "start": 29.452324937296414
+ },
+ {
+  "instance": [
+   "deblur",
+   "test_0003_label0"
+  ],
+  "minimum": 4.84755200910997,
+  "error": 1.2437428864586764e-10,
+  "quality": 30.363307447278824,
+  "start": 25.665433021919533
+ },
+ {
+  "instance": [
+   "deblur",
+   "test_0009_label0"
+  ],
+  "minimum": 4.323507168470787,
+  "error": 1.0389911153652065e-11,
+  "quality": 30.909409582347443,
+  "start": 27.944915619061717
+ },
+ {
+  "instance": [
+   "deblur",
+   "test_0019_label0"
+  ],
+  "minimum": 3.931962801626484,
+  "error": 6.894040893712372e-12,
+  "quality": 30.790338194213373,
+  "start": 27.321071163317782
+ },
+ {
+  "instance": [
+   "deblur",
+   "test_0000_label1"
+  ],
+  "minimum": 3.6430718407773774,
+  "error": 1.0953904450161644e-11,
+  "quality": 31.531354910259868,
+  "start": 28.059858314317836
+ },
+ {
+  "instance": [
+   "deblur",
+   "test_0002_label1"
+  ],
+  "minimum": 4.243861126688238,
+  "error": 1.582645126063653e-11,
+  "quality": 31.571609125378295,
+  "start": 28.73851229797161
+ },
+ {
+  "instance": [
+   "deblur",
+   "test_0004_label1"
+  ],
+  "minimum": 2.923699127437202,
+  "error": 7.433076376628378e-11,
+  "quality": 32.98806502389604,
+  "start": 30.345375379058858
+ },
+ {
+  "instance": [
+   "deblur",
+   "test_0005_label1"
+  ],
+  "minimum": 2.5482575820871043,
+  "error": 4.046984969363621e-12,
+  "quality": 32.85697783704649,
+  "start": 31.872186279829556
+ }
+]

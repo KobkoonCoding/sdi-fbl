@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper.
+title: "Code for the paper 'A double-inertial forward-backward method with closed-form parameters for non-Lipschitz gradients'"
+type: software
+authors:
+  - family-names: Janngam
+    given-names: Kobkoon
+    orcid: "https://orcid.org/0009-0003-9196-5018"
+  - family-names: Suantai
+    given-names: Suthep
+    orcid: "https://orcid.org/0000-0002-4478-1422"
+version: 2.0.0
+doi: 10.5281/zenodo.25634014
+repository-code: "https://github.com/KobkoonCoding/sdi-fbl"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "A double-inertial forward-backward method with closed-form parameters for non-Lipschitz gradients"
+  authors:
+    - family-names: Janngam
+      given-names: Kobkoon
+      orcid: "https://orcid.org/0009-0003-9196-5018"
+    - family-names: Suantai
+      given-names: Suthep
+      orcid: "https://orcid.org/0000-0002-4478-1422"
+  year: 2026

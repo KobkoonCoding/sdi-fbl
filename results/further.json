@@ -1,0 +1,9062 @@
+[
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "adapgm",
+"products": [
+163.0,
+675.0
+],
+"seconds": [
+0.23312132060527802,
+0.9585914686322212
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "fista_restart",
+"products": [
+82.0,
+198.0
+],
+"seconds": [
+0.19807948917150497,
+0.4904007539153099
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "fista_restart_adapted",
+"products": [
+88.0,
+258.0
+],
+"seconds": [
+0.149017084389925,
+0.4376339390873909
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "fixed_step",
+"products": [
+63.0,
+211.0
+],
+"seconds": [
+0.11610046774148941,
+0.3948324918746948
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "inertial_step_dropped",
+"products": [
+58.0,
+150.0
+],
+"seconds": [
+0.1042834147810936,
+0.26258452609181404
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "lu_mei",
+"products": [
+115.0,
+2997.0
+],
+"seconds": [
+0.3309893161058426,
+9.010641820728779
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "method3",
+"products": [
+383.0,
+1683.0
+],
+"seconds": [
+1.689878910779953,
+7.119289010763168
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "sdi_fbl",
+"products": [
+75.0,
+224.0
+],
+"seconds": [
+0.13583261519670486,
+0.39718953520059586
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "without_first_term",
+"products": [
+112.0,
+221.0
+],
+"seconds": [
+0.19622056558728218,
+0.38443173468112946
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "without_second_term",
+"products": [
+558.0,
+1844.0
+],
+"seconds": [
+1.0550560727715492,
+3.6605784818530083
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "adapgm",
+"products": [
+165.0,
+1053.0
+],
+"seconds": [
+0.19578416272997856,
+1.242573868483305
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "fista_restart",
+"products": [
+87.0,
+247.0
+],
+"seconds": [
+0.12811562791466713,
+0.36589275673031807
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "fista_restart_adapted",
+"products": [
+90.0,
+264.0
+],
+"seconds": [
+0.12229174748063087,
+0.3602261357009411
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "fixed_step",
+"products": [
+77.0,
+269.0
+],
+"seconds": [
+0.13839081674814224,
+0.5041355900466442
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "inertial_step_dropped",
+"products": [
+59.0,
+191.0
+],
+"seconds": [
+0.11568183824419975,
+0.37369490414857864
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "lu_mei",
+"products": [
+131.0,
+null
+],
+"seconds": [
+0.18869390338659286,
+null
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "method3",
+"products": [
+347.0,
+2355.0
+],
+"seconds": [
+0.6192789822816849,
+4.241550792008638
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "sdi_fbl",
+"products": [
+60.0,
+202.0
+],
+"seconds": [
+0.12148250266909599,
+0.39914674684405327
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "without_first_term",
+"products": [
+114.0,
+290.0
+],
+"seconds": [
+0.4193185269832611,
+1.0961522124707699
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "without_second_term",
+"products": [
+818.0,
+2178.0
+],
+"seconds": [
+1.2739299796521664,
+3.48180940002203
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "adapgm",
+"products": [
+169.0,
+1379.0
+],
+"seconds": [
+0.2710428833961487,
+2.217695254832506
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "fista_restart",
+"products": [
+83.0,
+285.0
+],
+"seconds": [
+0.1138274222612381,
+0.394286073744297
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "fista_restart_adapted",
+"products": [
+91.0,
+321.0
+],
+"seconds": [
+0.14897724241018295,
+0.5333706997334957
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "fixed_step",
+"products": [
+79.0,
+302.0
+],
+"seconds": [
+0.16237640008330345,
+0.6254977658390999
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "inertial_step_dropped",
+"products": [
+68.0,
+264.0
+],
+"seconds": [
+0.12050457298755646,
+0.50857063382864
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "lu_mei",
+"products": [
+129.0,
+null
+],
+"seconds": [
+0.19750630483031273,
+null
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "method3",
+"products": [
+407.0,
+null
+],
+"seconds": [
+0.5904131010174751,
+null
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "sdi_fbl",
+"products": [
+68.0,
+240.0
+],
+"seconds": [
+0.22922689095139503,
+0.8144073523581028
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "without_first_term",
+"products": [
+100.0,
+302.0
+],
+"seconds": [
+0.5159865841269493,
+1.6840936727821827
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "without_second_term",
+"products": [
+906.0,
+2552.0
+],
+"seconds": [
+1.6200375817716122,
+4.929840810596943
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "adapgm",
+"products": [
+155.0,
+1277.0
+],
+"seconds": [
+0.20494360104203224,
+1.670072689652443
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "fista_restart",
+"products": [
+69.0,
+253.0
+],
+"seconds": [
+0.12372368946671486,
+0.46468300744891167
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "fista_restart_adapted",
+"products": [
+77.0,
+429.0
+],
+"seconds": [
+0.17198915034532547,
+1.005699209868908
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "fixed_step",
+"products": [
+71.0,
+299.0
+],
+"seconds": [
+0.1725754588842392,
+0.749989066272974
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "inertial_step_dropped",
+"products": [
+67.0,
+227.0
+],
+"seconds": [
+0.1147540956735611,
+0.38685787469148636
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "lu_mei",
+"products": [
+133.0,
+null
+],
+"seconds": [
+0.2027801275253296,
+null
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "method3",
+"products": [
+307.0,
+2699.0
+],
+"seconds": [
+0.5146127678453922,
+4.31837672740221
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "sdi_fbl",
+"products": [
+67.0,
+218.0
+],
+"seconds": [
+0.11672315001487732,
+0.3798490799963474
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "without_first_term",
+"products": [
+115.0,
+274.0
+],
+"seconds": [
+0.37568580359220505,
+0.9103686474263668
+]
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "without_second_term",
+"products": [
+944.0,
+2388.0
+],
+"seconds": [
+1.8194959908723831,
+4.672833360731602
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "adapgm",
+"products": [
+99.0,
+553.0
+],
+"seconds": [
+0.12391481176018715,
+0.6889337822794914
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "fista_restart",
+"products": [
+61.0,
+167.0
+],
+"seconds": [
+0.1204979419708252,
+0.32484086230397224
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "fista_restart_adapted",
+"products": [
+65.0,
+193.0
+],
+"seconds": [
+0.10012279823422432,
+0.29991390183568
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "fixed_step",
+"products": [
+57.0,
+177.0
+],
+"seconds": [
+0.1040651984512806,
+0.3330293819308281
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "inertial_step_dropped",
+"products": [
+53.0,
+120.0
+],
+"seconds": [
+0.22573845461010933,
+0.5130859799683094
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "lu_mei",
+"products": [
+93.0,
+2627.0
+],
+"seconds": [
+0.12823104113340378,
+3.5976629853248596
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "method3",
+"products": [
+225.0,
+1269.0
+],
+"seconds": [
+0.628322146832943,
+3.69671044126153
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "sdi_fbl",
+"products": [
+52.0,
+120.0
+],
+"seconds": [
+0.14997586607933044,
+0.35144035518169403
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "without_first_term",
+"products": [
+107.0,
+187.0
+],
+"seconds": [
+0.3209467642009258,
+0.5629601627588272
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "without_second_term",
+"products": [
+778.0,
+2046.0
+],
+"seconds": [
+2.6460614316165447,
+7.073476508259773
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "adapgm",
+"products": [
+77.0,
+527.0
+],
+"seconds": [
+0.11472518742084503,
+0.7779011353850365
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "fista_restart",
+"products": [
+51.0,
+169.0
+],
+"seconds": [
+0.0822339877486229,
+0.27376773208379745
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "fista_restart_adapted",
+"products": [
+57.0,
+261.0
+],
+"seconds": [
+0.10901021212339401,
+0.5206919237971306
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "fixed_step",
+"products": [
+51.0,
+193.0
+],
+"seconds": [
+0.10207529738545418,
+0.40340741723775864
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "inertial_step_dropped",
+"products": [
+48.0,
+123.0
+],
+"seconds": [
+0.07844985276460648,
+0.19730062037706375
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "lu_mei",
+"products": [
+83.0,
+2341.0
+],
+"seconds": [
+0.12320683524012566,
+3.4886820688843727
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "method3",
+"products": [
+167.0,
+1349.0
+],
+"seconds": [
+0.29483602195978165,
+2.4169631339609623
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+123.0
+],
+"seconds": [
+0.2757718935608864,
+0.716741856187582
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "without_first_term",
+"products": [
+112.0,
+172.0
+],
+"seconds": [
+0.21502722427248955,
+0.3330394774675369
+]
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "without_second_term",
+"products": [
+768.0,
+2098.0
+],
+"seconds": [
+2.1824243776500225,
+6.47902487590909
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "fista_restart",
+"products": [
+884.0,
+2903.0
+],
+"seconds": [
+0.03205959498882294,
+0.11707280948758125
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+993.0,
+3219.0
+],
+"seconds": [
+0.03604533150792122,
+0.12922428175807
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "fixed_step",
+"products": [
+386.0,
+902.0
+],
+"seconds": [
+0.04019232839345932,
+0.0919739417731762
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+310.0,
+749.0
+],
+"seconds": [
+0.01402324065566063,
+0.035072583705186844
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "lu_mei",
+"products": [
+1223.0,
+null
+],
+"seconds": [
+0.046115681529045105,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "sdi_fbl",
+"products": [
+310.0,
+721.0
+],
+"seconds": [
+0.01415833830833435,
+0.03533276170492172
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "without_first_term",
+"products": [
+620.0,
+2129.0
+],
+"seconds": [
+0.028685688972473145,
+0.10464764013886452
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "without_second_term",
+"products": [
+1728.0,
+null
+],
+"seconds": [
+0.07261568307876587,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "fista_restart",
+"products": [
+831.0,
+2465.0
+],
+"seconds": [
+0.0295732244849205,
+0.09851115942001343
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+913.0,
+2277.0
+],
+"seconds": [
+0.03240823373198509,
+0.08716138079762459
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "fixed_step",
+"products": [
+299.0,
+773.0
+],
+"seconds": [
+0.030693165957927704,
+0.07925567030906677
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+264.0,
+659.0
+],
+"seconds": [
+0.011795863509178162,
+0.03093598410487175
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "lu_mei",
+"products": [
+919.0,
+null
+],
+"seconds": [
+0.034512124955654144,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "method3",
+"products": [
+7315.0,
+null
+],
+"seconds": [
+0.9454542025923729,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "sdi_fbl",
+"products": [
+306.0,
+644.0
+],
+"seconds": [
+0.0142502561211586,
+0.03224140405654907
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "without_first_term",
+"products": [
+706.0,
+2035.0
+],
+"seconds": [
+0.03268475830554962,
+0.10059535503387451
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "without_second_term",
+"products": [
+6974.0,
+null
+],
+"seconds": [
+0.28984957933425903,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "fista_restart",
+"products": [
+859.0,
+2045.0
+],
+"seconds": [
+0.030472658574581146,
+0.0795062780380249
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+961.0,
+2203.0
+],
+"seconds": [
+0.033967871218919754,
+0.08499550446867943
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "fixed_step",
+"products": [
+304.0,
+735.0
+],
+"seconds": [
+0.03086327388882637,
+0.0715801827609539
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+340.0,
+627.0
+],
+"seconds": [
+0.015130564570426941,
+0.028739847242832184
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "lu_mei",
+"products": [
+1207.0,
+null
+],
+"seconds": [
+0.04540584236383438,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "sdi_fbl",
+"products": [
+342.0,
+697.0
+],
+"seconds": [
+0.015050332993268967,
+0.033874038606882095
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "without_first_term",
+"products": [
+678.0,
+1772.0
+],
+"seconds": [
+0.03166589140892029,
+0.08640855550765991
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "without_second_term",
+"products": [
+2370.0,
+null
+],
+"seconds": [
+0.11919873580336571,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "fista_restart",
+"products": [
+952.0,
+2833.0
+],
+"seconds": [
+0.03387781232595444,
+0.1113070510327816
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+1035.0,
+2981.0
+],
+"seconds": [
+0.036190617829561234,
+0.11448916047811508
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "fixed_step",
+"products": [
+338.0,
+690.0
+],
+"seconds": [
+0.03258891776204109,
+0.0648215152323246
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+417.0,
+941.0
+],
+"seconds": [
+0.018978752195835114,
+0.04398545250296593
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "lu_mei",
+"products": [
+1519.0,
+null
+],
+"seconds": [
+0.05708751827478409,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "method3",
+"products": [
+9419.0,
+null
+],
+"seconds": [
+0.9866343326866627,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "sdi_fbl",
+"products": [
+407.0,
+817.0
+],
+"seconds": [
+0.018743783235549927,
+0.041125036776065826
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "without_first_term",
+"products": [
+824.0,
+1948.0
+],
+"seconds": [
+0.043475255370140076,
+0.10772641748189926
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "without_second_term",
+"products": [
+6570.0,
+null
+],
+"seconds": [
+0.30128710716962814,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "fista_restart",
+"products": [
+1114.0,
+3326.0
+],
+"seconds": [
+0.040579114109277725,
+0.1345072276890278
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+1268.0,
+3598.0
+],
+"seconds": [
+0.046128496527671814,
+0.1433621160686016
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "fixed_step",
+"products": [
+487.0,
+764.0
+],
+"seconds": [
+0.04982501640915871,
+0.076998982578516
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+379.0,
+748.0
+],
+"seconds": [
+0.016695629805326462,
+0.03396308422088623
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "lu_mei",
+"products": [
+1357.0,
+null
+],
+"seconds": [
+0.050981614738702774,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "sdi_fbl",
+"products": [
+379.0,
+824.0
+],
+"seconds": [
+0.019382406026124954,
+0.04748781397938728
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "without_first_term",
+"products": [
+820.0,
+1834.0
+],
+"seconds": [
+0.03695434704422951,
+0.08575324341654778
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "fista_restart",
+"products": [
+785.0,
+2143.0
+],
+"seconds": [
+0.02839648723602295,
+0.0850418284535408
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+865.0,
+2323.0
+],
+"seconds": [
+0.03136684000492096,
+0.09164562076330185
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "fixed_step",
+"products": [
+295.0,
+607.0
+],
+"seconds": [
+0.030133433640003204,
+0.061300359666347504
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+346.0,
+715.0
+],
+"seconds": [
+0.015751566737890244,
+0.03390372917056084
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "lu_mei",
+"products": [
+949.0,
+null
+],
+"seconds": [
+0.042674608528614044,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "method3",
+"products": [
+3561.0,
+null
+],
+"seconds": [
+0.4336067698895931,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "sdi_fbl",
+"products": [
+335.0,
+587.0
+],
+"seconds": [
+0.015183515846729279,
+0.0287889763712883
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "without_first_term",
+"products": [
+669.0,
+1510.0
+],
+"seconds": [
+0.03604573756456375,
+0.08522824570536613
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "without_second_term",
+"products": [
+1950.0,
+null
+],
+"seconds": [
+0.08146928623318672,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "fista_restart",
+"products": [
+972.0,
+2420.0
+],
+"seconds": [
+0.0340891107916832,
+0.09413307905197144
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+1091.0,
+2347.0
+],
+"seconds": [
+0.03936004638671875,
+0.09124354273080826
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "fixed_step",
+"products": [
+336.0,
+629.0
+],
+"seconds": [
+0.03286100551486015,
+0.06006862595677376
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+310.0,
+657.0
+],
+"seconds": [
+0.026969168335199356,
+0.04676910862326622
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "lu_mei",
+"products": [
+1613.0,
+null
+],
+"seconds": [
+0.061411164700984955,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "sdi_fbl",
+"products": [
+346.0,
+646.0
+],
+"seconds": [
+0.016294583678245544,
+0.03335776925086975
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "without_first_term",
+"products": [
+711.0,
+1625.0
+],
+"seconds": [
+0.03184961900115013,
+0.07814978808164597
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "without_second_term",
+"products": [
+4514.0,
+null
+],
+"seconds": [
+0.18522349372506142,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "fista_restart",
+"products": [
+1079.0,
+2710.0
+],
+"seconds": [
+0.03882432356476784,
+0.106888297945261
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+1187.0,
+2933.0
+],
+"seconds": [
+0.051723893731832504,
+0.13759856298565865
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "fixed_step",
+"products": [
+448.0,
+808.0
+],
+"seconds": [
+0.045076120644807816,
+0.08106224238872528
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+324.0,
+826.0
+],
+"seconds": [
+0.014644820243120193,
+0.038847170770168304
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "lu_mei",
+"products": [
+1285.0,
+null
+],
+"seconds": [
+0.04857960715889931,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "sdi_fbl",
+"products": [
+275.0,
+767.0
+],
+"seconds": [
+0.013247847557067871,
+0.0398789718747139
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "without_first_term",
+"products": [
+979.0,
+2231.0
+],
+"seconds": [
+0.044894859194755554,
+0.10595636814832687
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "without_second_term",
+"products": [
+3670.0,
+null
+],
+"seconds": [
+0.18292421102523804,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "fista_restart",
+"products": [
+819.0,
+2657.0
+],
+"seconds": [
+0.030044425278902054,
+0.10891436785459518
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+923.0,
+3004.0
+],
+"seconds": [
+0.03398655354976654,
+0.12239044904708862
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "fixed_step",
+"products": [
+281.0,
+648.0
+],
+"seconds": [
+0.029393009841442108,
+0.0656193234026432
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+327.0,
+668.0
+],
+"seconds": [
+0.014332745224237442,
+0.030683599412441254
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "lu_mei",
+"products": [
+1069.0,
+null
+],
+"seconds": [
+0.040473222732543945,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "sdi_fbl",
+"products": [
+327.0,
+745.0
+],
+"seconds": [
+0.01458929106593132,
+0.036248426884412766
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "without_first_term",
+"products": [
+618.0,
+1647.0
+],
+"seconds": [
+0.027560904622077942,
+0.07670710235834122
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "without_second_term",
+"products": [
+2392.0,
+null
+],
+"seconds": [
+0.100687425583601,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "fista_restart",
+"products": [
+881.0,
+2342.0
+],
+"seconds": [
+0.036001864820718765,
+0.10697530955076218
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+991.0,
+2297.0
+],
+"seconds": [
+0.03552330285310745,
+0.08945086598396301
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "fixed_step",
+"products": [
+401.0,
+819.0
+],
+"seconds": [
+0.04026459529995918,
+0.08085091039538383
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+326.0,
+596.0
+],
+"seconds": [
+0.014684055000543594,
+0.027583353221416473
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "lu_mei",
+"products": [
+1345.0,
+null
+],
+"seconds": [
+0.050686098635196686,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "method3",
+"products": [
+9207.0,
+null
+],
+"seconds": [
+0.9796016030013561,
+null
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "sdi_fbl",
+"products": [
+340.0,
+713.0
+],
+"seconds": [
+0.0154033824801445,
+0.035712603479623795
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "without_first_term",
+"products": [
+977.0,
+2012.0
+],
+"seconds": [
+0.052166521549224854,
+0.11276490986347198
+]
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "without_second_term",
+"products": [
+3522.0,
+null
+],
+"seconds": [
+0.1734301634132862,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "fista_restart",
+"products": [
+4903.0,
+null
+],
+"seconds": [
+0.21019725874066353,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+5132.0,
+null
+],
+"seconds": [
+0.21778855845332146,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "fixed_step",
+"products": [
+1172.0,
+2991.0
+],
+"seconds": [
+0.1484403870999813,
+0.38445404171943665
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+7827.0,
+null
+],
+"seconds": [
+0.4519130103290081,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "lu_mei",
+"products": [
+4489.0,
+null
+],
+"seconds": [
+0.17337442934513092,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1210.0,
+3084.0
+],
+"seconds": [
+0.07279190421104431,
+0.20948422700166702
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "without_first_term",
+"products": [
+3447.0,
+9035.0
+],
+"seconds": [
+0.18607820570468903,
+0.5577431581914425
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "fista_restart",
+"products": [
+7506.0,
+null
+],
+"seconds": [
+0.32299042120575905,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+8120.0,
+null
+],
+"seconds": [
+0.3506879396736622,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "fixed_step",
+"products": [
+2026.0,
+2657.0
+],
+"seconds": [
+0.2570703327655792,
+0.3377901427447796
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "lu_mei",
+"products": [
+6041.0,
+null
+],
+"seconds": [
+0.23821216449141502,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "sdi_fbl",
+"products": [
+2238.0,
+2847.0
+],
+"seconds": [
+0.14383502677083015,
+0.18753766268491745
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "without_first_term",
+"products": [
+6268.0,
+8781.0
+],
+"seconds": [
+0.4061441048979759,
+0.5843559801578522
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "fista_restart",
+"products": [
+4973.0,
+null
+],
+"seconds": [
+0.21892082318663597,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+5110.0,
+null
+],
+"seconds": [
+0.2625899091362953,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "fixed_step",
+"products": [
+1333.0,
+3346.0
+],
+"seconds": [
+0.19565662741661072,
+0.5070259124040604
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+7977.0,
+null
+],
+"seconds": [
+0.4508156180381775,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "lu_mei",
+"products": [
+4405.0,
+null
+],
+"seconds": [
+0.17351340129971504,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1160.0,
+2799.0
+],
+"seconds": [
+0.08549614623188972,
+0.22719431295990944
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "without_first_term",
+"products": [
+3305.0,
+null
+],
+"seconds": [
+0.18288540095090866,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "fista_restart",
+"products": [
+4980.0,
+null
+],
+"seconds": [
+0.25244393572211266,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+5443.0,
+null
+],
+"seconds": [
+0.24100353568792343,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "fixed_step",
+"products": [
+1525.0,
+2998.0
+],
+"seconds": [
+0.18529486283659935,
+0.3653070218861103
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+2751.0,
+null
+],
+"seconds": [
+0.15079747885465622,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "lu_mei",
+"products": [
+4089.0,
+null
+],
+"seconds": [
+0.1646147221326828,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1458.0,
+3052.0
+],
+"seconds": [
+0.10593340173363686,
+0.23331451788544655
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "without_first_term",
+"products": [
+4500.0,
+null
+],
+"seconds": [
+0.25052763521671295,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "fista_restart",
+"products": [
+4457.0,
+9177.0
+],
+"seconds": [
+0.1915670894086361,
+0.41700152307748795
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+4860.0,
+null
+],
+"seconds": [
+0.20532924681901932,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "fixed_step",
+"products": [
+1328.0,
+2324.0
+],
+"seconds": [
+0.1652470976114273,
+0.31105296686291695
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+3029.0,
+null
+],
+"seconds": [
+0.16527801379561424,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "lu_mei",
+"products": [
+4599.0,
+null
+],
+"seconds": [
+0.1831793114542961,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1468.0,
+2717.0
+],
+"seconds": [
+0.08728619664907455,
+0.17847371846437454
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "without_first_term",
+"products": [
+4038.0,
+8150.0
+],
+"seconds": [
+0.21363265812397003,
+0.46421515569090843
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "fista_restart",
+"products": [
+5417.0,
+null
+],
+"seconds": [
+0.23391461744904518,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+6171.0,
+null
+],
+"seconds": [
+0.2622164972126484,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "fixed_step",
+"products": [
+1602.0,
+2757.0
+],
+"seconds": [
+0.2338859736919403,
+0.41238346323370934
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "lu_mei",
+"products": [
+4629.0,
+null
+],
+"seconds": [
+0.17905128002166748,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1767.0,
+2904.0
+],
+"seconds": [
+0.11001087725162506,
+0.19295286759734154
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "without_first_term",
+"products": [
+4628.0,
+8370.0
+],
+"seconds": [
+0.2551010102033615,
+0.4879044443368912
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "fista_restart",
+"products": [
+7708.0,
+null
+],
+"seconds": [
+0.334772028028965,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+8327.0,
+null
+],
+"seconds": [
+0.3600744567811489,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "fixed_step",
+"products": [
+3552.0,
+4712.0
+],
+"seconds": [
+0.4490152560174465,
+0.5884664729237556
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+7100.0,
+9965.0
+],
+"seconds": [
+0.39362281560897827,
+0.5590192079544067
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "lu_mei",
+"products": [
+8009.0,
+null
+],
+"seconds": [
+0.3782612793147564,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "sdi_fbl",
+"products": [
+3391.0,
+4457.0
+],
+"seconds": [
+0.25559060648083687,
+0.3447319306433201
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "without_first_term",
+"products": [
+7924.0,
+null
+],
+"seconds": [
+0.4440423212945461,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "fista_restart",
+"products": [
+4144.0,
+9507.0
+],
+"seconds": [
+0.17513231188058853,
+0.4312428906559944
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+4444.0,
+null
+],
+"seconds": [
+0.1814270131289959,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "fixed_step",
+"products": [
+1030.0,
+1851.0
+],
+"seconds": [
+0.13382554426789284,
+0.23921356350183487
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+5754.0,
+null
+],
+"seconds": [
+0.326994426548481,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "lu_mei",
+"products": [
+5137.0,
+null
+],
+"seconds": [
+0.20380310341715813,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1124.0,
+2616.0
+],
+"seconds": [
+0.06478240713477135,
+0.1713024638593197
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "without_first_term",
+"products": [
+2938.0,
+7422.0
+],
+"seconds": [
+0.1636039838194847,
+0.4469348154962063
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "fista_restart",
+"products": [
+5733.0,
+null
+],
+"seconds": [
+0.2850082218647003,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+6247.0,
+null
+],
+"seconds": [
+0.26576386019587517,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "fixed_step",
+"products": [
+1312.0,
+2360.0
+],
+"seconds": [
+0.16496922820806503,
+0.29759596660733223
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "lu_mei",
+"products": [
+5575.0,
+null
+],
+"seconds": [
+0.22227432951331139,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1587.0,
+2336.0
+],
+"seconds": [
+0.09976297989487648,
+0.15351656824350357
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "without_first_term",
+"products": [
+3444.0,
+6010.0
+],
+"seconds": [
+0.18575073033571243,
+0.3411954306066036
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "fista_restart",
+"products": [
+2796.0,
+8122.0
+],
+"seconds": [
+0.11409765481948853,
+0.38957494869828224
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+3308.0,
+9018.0
+],
+"seconds": [
+0.13768872618675232,
+0.4053724445402622
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "fixed_step",
+"products": [
+764.0,
+1663.0
+],
+"seconds": [
+0.0989556573331356,
+0.2167583741247654
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+8896.0,
+null
+],
+"seconds": [
+0.5112509652972221,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "lu_mei",
+"products": [
+3449.0,
+null
+],
+"seconds": [
+0.13584281876683235,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "sdi_fbl",
+"products": [
+896.0,
+1862.0
+],
+"seconds": [
+0.06067391857504845,
+0.14019083976745605
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "without_first_term",
+"products": [
+2150.0,
+5034.0
+],
+"seconds": [
+0.11460969597101212,
+0.28891322761774063
+]
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "fista_restart",
+"products": [
+2301.0,
+5329.0
+],
+"seconds": [
+0.09148110821843147,
+0.22639356926083565
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+2517.0,
+5848.0
+],
+"seconds": [
+0.09988058358430862,
+0.24732017889618874
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "fixed_step",
+"products": [
+545.0,
+1171.0
+],
+"seconds": [
+0.05959277227520943,
+0.1337541863322258
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "lu_mei",
+"products": [
+3893.0,
+null
+],
+"seconds": [
+0.1588345766067505,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "sdi_fbl",
+"products": [
+660.0,
+1131.0
+],
+"seconds": [
+0.04424960911273956,
+0.08141586929559708
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "without_first_term",
+"products": [
+1750.0,
+3057.0
+],
+"seconds": [
+0.09647242724895477,
+0.1778208613395691
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "fista_restart",
+"products": [
+1588.0,
+6308.0
+],
+"seconds": [
+0.06154884770512581,
+0.2799706980586052
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+1926.0,
+7020.0
+],
+"seconds": [
+0.07626469805836678,
+0.31265170127153397
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "fixed_step",
+"products": [
+400.0,
+3149.0
+],
+"seconds": [
+0.044966667890548706,
+0.3654399812221527
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+8441.0,
+null
+],
+"seconds": [
+0.45437029749155045,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "lu_mei",
+"products": [
+2815.0,
+null
+],
+"seconds": [
+0.11321521922945976,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "sdi_fbl",
+"products": [
+525.0,
+1210.0
+],
+"seconds": [
+0.034755997359752655,
+0.09466168284416199
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "without_first_term",
+"products": [
+915.0,
+2565.0
+],
+"seconds": [
+0.04954410716891289,
+0.15085209161043167
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "without_second_term",
+"products": [
+7496.0,
+null
+],
+"seconds": [
+0.4507214017212391,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "fista_restart",
+"products": [
+1501.0,
+6637.0
+],
+"seconds": [
+0.06527308002114296,
+0.3332052566111088
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+1634.0,
+6644.0
+],
+"seconds": [
+0.06296805292367935,
+0.29255110770463943
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "fixed_step",
+"products": [
+363.0,
+982.0
+],
+"seconds": [
+0.04057915508747101,
+0.11297987774014473
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "lu_mei",
+"products": [
+2399.0,
+null
+],
+"seconds": [
+0.11408402025699615,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "sdi_fbl",
+"products": [
+514.0,
+1156.0
+],
+"seconds": [
+0.03320957347750664,
+0.08880268037319183
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "without_first_term",
+"products": [
+878.0,
+3547.0
+],
+"seconds": [
+0.042979929596185684,
+0.20034177601337433
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "without_second_term",
+"products": [
+1968.0,
+null
+],
+"seconds": [
+0.09270495921373367,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "fista_restart",
+"products": [
+2147.0,
+5808.0
+],
+"seconds": [
+0.08584699407219887,
+0.2540218159556389
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+2359.0,
+6251.0
+],
+"seconds": [
+0.09597723558545113,
+0.2744542360305786
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "fixed_step",
+"products": [
+487.0,
+1083.0
+],
+"seconds": [
+0.06108139455318451,
+0.13298360630869865
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+5325.0,
+null
+],
+"seconds": [
+0.2944367900490761,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "lu_mei",
+"products": [
+2919.0,
+null
+],
+"seconds": [
+0.11893659457564354,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "sdi_fbl",
+"products": [
+600.0,
+1468.0
+],
+"seconds": [
+0.03320370987057686,
+0.09059713408350945
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "without_first_term",
+"products": [
+1139.0,
+3044.0
+],
+"seconds": [
+0.059295739978551865,
+0.16912217810750008
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "fista_restart",
+"products": [
+2359.0,
+5500.0
+],
+"seconds": [
+0.09208393469452858,
+0.23179484903812408
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+2566.0,
+5966.0
+],
+"seconds": [
+0.12148186191916466,
+0.3025851882994175
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "fixed_step",
+"products": [
+563.0,
+1341.0
+],
+"seconds": [
+0.06237567961215973,
+0.15286695584654808
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+7044.0,
+null
+],
+"seconds": [
+0.3911808542907238,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "lu_mei",
+"products": [
+3649.0,
+null
+],
+"seconds": [
+0.14790576696395874,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "sdi_fbl",
+"products": [
+607.0,
+1273.0
+],
+"seconds": [
+0.040426719933748245,
+0.09833456948399544
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "without_first_term",
+"products": [
+1518.0,
+3905.0
+],
+"seconds": [
+0.09805440902709961,
+0.2703796550631523
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "fista_restart",
+"products": [
+1903.0,
+4909.0
+],
+"seconds": [
+0.07301776111125946,
+0.20772149041295052
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+1984.0,
+5389.0
+],
+"seconds": [
+0.07702339813113213,
+0.230840515345335
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "fixed_step",
+"products": [
+515.0,
+920.0
+],
+"seconds": [
+0.07111575827002525,
+0.12652871012687683
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+7893.0,
+null
+],
+"seconds": [
+0.4324563704431057,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "lu_mei",
+"products": [
+2821.0,
+null
+],
+"seconds": [
+0.11418652534484863,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "sdi_fbl",
+"products": [
+743.0,
+1306.0
+],
+"seconds": [
+0.04245569556951523,
+0.08423293009400368
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "without_first_term",
+"products": [
+1208.0,
+2904.0
+],
+"seconds": [
+0.06489044055342674,
+0.1671547368168831
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "fista_restart",
+"products": [
+2436.0,
+4776.0
+],
+"seconds": [
+0.1097896508872509,
+0.23236234858632088
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+2704.0,
+5254.0
+],
+"seconds": [
+0.10596901178359985,
+0.2180652916431427
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "fixed_step",
+"products": [
+649.0,
+1154.0
+],
+"seconds": [
+0.07151012122631073,
+0.13086869195103645
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "lu_mei",
+"products": [
+3761.0,
+null
+],
+"seconds": [
+0.15094111114740372,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "sdi_fbl",
+"products": [
+727.0,
+1162.0
+],
+"seconds": [
+0.045578815042972565,
+0.081635020673275
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "without_first_term",
+"products": [
+1763.0,
+3316.0
+],
+"seconds": [
+0.0940822958946228,
+0.18820371851325035
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "fista_restart",
+"products": [
+2155.0,
+5994.0
+],
+"seconds": [
+0.08616702631115913,
+0.25990768522024155
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+2058.0,
+6238.0
+],
+"seconds": [
+0.08128740638494492,
+0.2695602476596832
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "fixed_step",
+"products": [
+394.0,
+1292.0
+],
+"seconds": [
+0.044340282678604126,
+0.1532033123075962
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "lu_mei",
+"products": [
+2979.0,
+null
+],
+"seconds": [
+0.12289129942655563,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "sdi_fbl",
+"products": [
+702.0,
+1793.0
+],
+"seconds": [
+0.044989533722400665,
+0.1376180797815323
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "without_first_term",
+"products": [
+1136.0,
+5405.0
+],
+"seconds": [
+0.06073799729347229,
+0.3191834017634392
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "fista_restart",
+"products": [
+1928.0,
+5310.0
+],
+"seconds": [
+0.07555468752980232,
+0.22867603600025177
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+2172.0,
+5572.0
+],
+"seconds": [
+0.08498712629079819,
+0.23749756813049316
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "fixed_step",
+"products": [
+413.0,
+952.0
+],
+"seconds": [
+0.04338755086064339,
+0.14038574695587158
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+4790.0,
+8804.0
+],
+"seconds": [
+0.2593272551894188,
+0.49399181455373764
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "lu_mei",
+"products": [
+3391.0,
+null
+],
+"seconds": [
+0.13715841621160507,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "sdi_fbl",
+"products": [
+738.0,
+1589.0
+],
+"seconds": [
+0.042156726121902466,
+0.1039062850177288
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "without_first_term",
+"products": [
+1462.0,
+3834.0
+],
+"seconds": [
+0.07666167616844177,
+0.2155453935265541
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "adapgm",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "fista_restart",
+"products": [
+2549.0,
+5628.0
+],
+"seconds": [
+0.11906282231211662,
+0.28508713841438293
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "fista_restart_adapted",
+"products": [
+2434.0,
+5354.0
+],
+"seconds": [
+0.09596670046448708,
+0.2272070236504078
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "fixed_step",
+"products": [
+523.0,
+1099.0
+],
+"seconds": [
+0.058867473155260086,
+0.12717565521597862
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "inertial_step_dropped",
+"products": [
+5396.0,
+null
+],
+"seconds": [
+0.2915954813361168,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "lu_mei",
+"products": [
+3119.0,
+null
+],
+"seconds": [
+0.12578348442912102,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "method3",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "sdi_fbl",
+"products": [
+699.0,
+1379.0
+],
+"seconds": [
+0.03835427388548851,
+0.08687201514840126
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "without_first_term",
+"products": [
+1773.0,
+3914.0
+],
+"seconds": [
+0.09275756031274796,
+0.2202564738690853
+]
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "without_second_term",
+"products": [
+null,
+null
+],
+"seconds": [
+null,
+null
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "adapgm",
+"products": [
+251.0,
+981.0
+],
+"seconds": [
+0.0039114393293857574,
+0.015213772654533386
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "fista_restart",
+"products": [
+95.0,
+197.0
+],
+"seconds": [
+0.002198345959186554,
+0.00457228347659111
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "fista_restart_adapted",
+"products": [
+106.0,
+224.0
+],
+"seconds": [
+0.0028991177678108215,
+0.006102755665779114
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "fixed_step",
+"products": [
+49.0,
+131.0
+],
+"seconds": [
+0.0024796053767204285,
+0.006067056208848953
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "inertial_step_dropped",
+"products": [
+53.0,
+135.0
+],
+"seconds": [
+0.0019201785326004028,
+0.004675690084695816
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "lu_mei",
+"products": [
+137.0,
+499.0
+],
+"seconds": [
+0.003769155591726303,
+0.013808116316795349
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "method3",
+"products": [
+221.0,
+1053.0
+],
+"seconds": [
+0.009940247982740402,
+0.04437835142016411
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "sdi_fbl",
+"products": [
+51.0,
+131.0
+],
+"seconds": [
+0.0018760822713375092,
+0.004512082785367966
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "without_first_term",
+"products": [
+84.0,
+193.0
+],
+"seconds": [
+0.003017537295818329,
+0.006738204509019852
+]
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "without_second_term",
+"products": [
+448.0,
+1564.0
+],
+"seconds": [
+0.019583966583013535,
+0.05876780301332474
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "adapgm",
+"products": [
+239.0,
+965.0
+],
+"seconds": [
+0.004433296620845795,
+0.017696380615234375
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "fista_restart",
+"products": [
+92.0,
+187.0
+],
+"seconds": [
+0.002209063619375229,
+0.00447627529501915
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "fista_restart_adapted",
+"products": [
+104.0,
+196.0
+],
+"seconds": [
+0.0024856403470039368,
+0.004650980234146118
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "fixed_step",
+"products": [
+47.0,
+135.0
+],
+"seconds": [
+0.002913888543844223,
+0.0071706101298332214
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "inertial_step_dropped",
+"products": [
+48.0,
+128.0
+],
+"seconds": [
+0.0017665363848209381,
+0.004428308457136154
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "lu_mei",
+"products": [
+129.0,
+601.0
+],
+"seconds": [
+0.0034649185836315155,
+0.016153879463672638
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "method3",
+"products": [
+185.0,
+1021.0
+],
+"seconds": [
+0.007906954735517502,
+0.04157065600156784
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+145.0
+],
+"seconds": [
+0.0018428005278110504,
+0.004957042634487152
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "without_first_term",
+"products": [
+86.0,
+197.0
+],
+"seconds": [
+0.0029622502624988556,
+0.006668511778116226
+]
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "without_second_term",
+"products": [
+374.0,
+1506.0
+],
+"seconds": [
+0.01578276976943016,
+0.05856146290898323
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "adapgm",
+"products": [
+253.0,
+977.0
+],
+"seconds": [
+0.004019487649202347,
+0.015368171036243439
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "fista_restart",
+"products": [
+95.0,
+193.0
+],
+"seconds": [
+0.002261720597743988,
+0.004655338823795319
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "fista_restart_adapted",
+"products": [
+106.0,
+214.0
+],
+"seconds": [
+0.0030491314828395844,
+0.006165031343698502
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "fixed_step",
+"products": [
+45.0,
+136.0
+],
+"seconds": [
+0.002303503453731537,
+0.006086330860853195
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "inertial_step_dropped",
+"products": [
+51.0,
+152.0
+],
+"seconds": [
+0.0018590055406093597,
+0.005167629569768906
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "lu_mei",
+"products": [
+131.0,
+705.0
+],
+"seconds": [
+0.0036245696246623993,
+0.019465383142232895
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "method3",
+"products": [
+201.0,
+1029.0
+],
+"seconds": [
+0.008789751678705215,
+0.04279951751232147
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+130.0
+],
+"seconds": [
+0.0021206699311733246,
+0.005343105643987656
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "without_first_term",
+"products": [
+77.0,
+189.0
+],
+"seconds": [
+0.0031997598707675934,
+0.007380172610282898
+]
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "without_second_term",
+"products": [
+426.0,
+1562.0
+],
+"seconds": [
+0.018420610576868057,
+0.06530358269810677
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "adapgm",
+"products": [
+261.0,
+975.0
+],
+"seconds": [
+0.004109315574169159,
+0.015134450048208237
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "fista_restart",
+"products": [
+95.0,
+191.0
+],
+"seconds": [
+0.0022932589054107666,
+0.004630323499441147
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "fista_restart_adapted",
+"products": [
+108.0,
+218.0
+],
+"seconds": [
+0.002499416470527649,
+0.0051251910626888275
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "fixed_step",
+"products": [
+50.0,
+127.0
+],
+"seconds": [
+0.0026570484042167664,
+0.006021760404109955
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "inertial_step_dropped",
+"products": [
+56.0,
+152.0
+],
+"seconds": [
+0.00205046683549881,
+0.005165282636880875
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "lu_mei",
+"products": [
+141.0,
+709.0
+],
+"seconds": [
+0.003858286887407303,
+0.019376996904611588
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "method3",
+"products": [
+225.0,
+1051.0
+],
+"seconds": [
+0.010000232607126236,
+0.04380024969577789
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "sdi_fbl",
+"products": [
+54.0,
+152.0
+],
+"seconds": [
+0.0019639506936073303,
+0.005322158336639404
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "without_first_term",
+"products": [
+84.0,
+212.0
+],
+"seconds": [
+0.002969712018966675,
+0.007245831191539764
+]
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "without_second_term",
+"products": [
+442.0,
+1576.0
+],
+"seconds": [
+0.020111504942178726,
+0.07848552986979485
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "adapgm",
+"products": [
+255.0,
+983.0
+],
+"seconds": [
+0.004141390323638916,
+0.015719786286354065
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "fista_restart",
+"products": [
+95.0,
+200.0
+],
+"seconds": [
+0.0022698603570461273,
+0.004786413162946701
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "fista_restart_adapted",
+"products": [
+110.0,
+202.0
+],
+"seconds": [
+0.002590179443359375,
+0.004749298095703125
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "fixed_step",
+"products": [
+47.0,
+132.0
+],
+"seconds": [
+0.002578526735305786,
+0.0062611885368824005
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "inertial_step_dropped",
+"products": [
+53.0,
+146.0
+],
+"seconds": [
+0.0019378028810024261,
+0.004988659173250198
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "lu_mei",
+"products": [
+141.0,
+607.0
+],
+"seconds": [
+0.0039161331951618195,
+0.01673433929681778
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "method3",
+"products": [
+231.0,
+1077.0
+],
+"seconds": [
+0.01012730598449707,
+0.04437539726495743
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "sdi_fbl",
+"products": [
+53.0,
+139.0
+],
+"seconds": [
+0.0019707269966602325,
+0.004782721400260925
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "without_first_term",
+"products": [
+81.0,
+223.0
+],
+"seconds": [
+0.002883855253458023,
+0.007550355046987534
+]
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "without_second_term",
+"products": [
+428.0,
+1554.0
+],
+"seconds": [
+0.01819193735718727,
+0.07755863294005394
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "adapgm",
+"products": [
+203.0,
+923.0
+],
+"seconds": [
+0.0032953135669231415,
+0.014784205704927444
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "fista_restart",
+"products": [
+86.0,
+185.0
+],
+"seconds": [
+0.002052944153547287,
+0.0044015273451805115
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "fista_restart_adapted",
+"products": [
+100.0,
+214.0
+],
+"seconds": [
+0.0023625418543815613,
+0.005093768239021301
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "fixed_step",
+"products": [
+45.0,
+135.0
+],
+"seconds": [
+0.002447325736284256,
+0.006177444010972977
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "inertial_step_dropped",
+"products": [
+48.0,
+114.0
+],
+"seconds": [
+0.001780737191438675,
+0.004015661776065826
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "lu_mei",
+"products": [
+125.0,
+495.0
+],
+"seconds": [
+0.0034289993345737457,
+0.013651590794324875
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "method3",
+"products": [
+175.0,
+1005.0
+],
+"seconds": [
+0.00790046900510788,
+0.042188238352537155
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+114.0
+],
+"seconds": [
+0.0017771199345588684,
+0.003992892801761627
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "without_first_term",
+"products": [
+78.0,
+215.0
+],
+"seconds": [
+0.0028400570154190063,
+0.0073572807013988495
+]
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "without_second_term",
+"products": [
+356.0,
+1478.0
+],
+"seconds": [
+0.015206102281808853,
+0.05286256596446037
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "adapgm",
+"products": [
+187.0,
+903.0
+],
+"seconds": [
+0.003042023628950119,
+0.014460287988185883
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "fista_restart",
+"products": [
+84.0,
+174.0
+],
+"seconds": [
+0.0019970834255218506,
+0.0040949322283267975
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "fista_restart_adapted",
+"products": [
+96.0,
+198.0
+],
+"seconds": [
+0.002300448715686798,
+0.0047226473689079285
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "fixed_step",
+"products": [
+45.0,
+123.0
+],
+"seconds": [
+0.00234946608543396,
+0.0058122724294662476
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "inertial_step_dropped",
+"products": [
+49.0,
+133.0
+],
+"seconds": [
+0.0017779171466827393,
+0.004508383572101593
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "lu_mei",
+"products": [
+119.0,
+487.0
+],
+"seconds": [
+0.0032905936241149902,
+0.013438113033771515
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "method3",
+"products": [
+149.0,
+981.0
+],
+"seconds": [
+0.006717070937156677,
+0.04068627208471298
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "sdi_fbl",
+"products": [
+49.0,
+133.0
+],
+"seconds": [
+0.0017813779413700104,
+0.004463654011487961
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "without_first_term",
+"products": [
+79.0,
+186.0
+],
+"seconds": [
+0.0028783828020095825,
+0.0064308010041713715
+]
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "without_second_term",
+"products": [
+328.0,
+1442.0
+],
+"seconds": [
+0.014236677438020706,
+0.049960412085056305
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "adapgm",
+"products": [
+233.0,
+955.0
+],
+"seconds": [
+0.00369885191321373,
+0.01506747305393219
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "fista_restart",
+"products": [
+93.0,
+176.0
+],
+"seconds": [
+0.0022178329527378082,
+0.004214733839035034
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "fista_restart_adapted",
+"products": [
+104.0,
+212.0
+],
+"seconds": [
+0.0024764761328697205,
+0.005072265863418579
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "fixed_step",
+"products": [
+48.0,
+133.0
+],
+"seconds": [
+0.0030432306230068207,
+0.007385570555925369
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "inertial_step_dropped",
+"products": [
+51.0,
+141.0
+],
+"seconds": [
+0.0021449364721775055,
+0.005492154508829117
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "lu_mei",
+"products": [
+133.0,
+699.0
+],
+"seconds": [
+0.003683127462863922,
+0.019244682043790817
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "method3",
+"products": [
+183.0,
+1017.0
+],
+"seconds": [
+0.007888425141572952,
+0.04137817397713661
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "sdi_fbl",
+"products": [
+49.0,
+134.0
+],
+"seconds": [
+0.0021055564284324646,
+0.00539456307888031
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "without_first_term",
+"products": [
+81.0,
+193.0
+],
+"seconds": [
+0.0028907284140586853,
+0.006544388830661774
+]
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "without_second_term",
+"products": [
+386.0,
+1516.0
+],
+"seconds": [
+0.017679709941148758,
+0.06055968627333641
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "adapgm",
+"products": [
+203.0,
+933.0
+],
+"seconds": [
+0.003721226006746292,
+0.016970034688711166
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "fista_restart",
+"products": [
+90.0,
+180.0
+],
+"seconds": [
+0.002180546522140503,
+0.004325833171606064
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "fista_restart_adapted",
+"products": [
+102.0,
+206.0
+],
+"seconds": [
+0.002434566617012024,
+0.0048966966569423676
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "fixed_step",
+"products": [
+45.0,
+135.0
+],
+"seconds": [
+0.0024423375725746155,
+0.00627569854259491
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "inertial_step_dropped",
+"products": [
+53.0,
+150.0
+],
+"seconds": [
+0.0022583305835723877,
+0.005928419530391693
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "lu_mei",
+"products": [
+135.0,
+607.0
+],
+"seconds": [
+0.0037234164774417877,
+0.016807444393634796
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "method3",
+"products": [
+167.0,
+987.0
+],
+"seconds": [
+0.007409173995256424,
+0.04049692675471306
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "sdi_fbl",
+"products": [
+51.0,
+140.0
+],
+"seconds": [
+0.00226394459605217,
+0.005808375775814056
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "without_first_term",
+"products": [
+81.0,
+197.0
+],
+"seconds": [
+0.003276251256465912,
+0.007739391177892685
+]
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "without_second_term",
+"products": [
+390.0,
+1518.0
+],
+"seconds": [
+0.02108098566532135,
+0.07404489070177078
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "adapgm",
+"products": [
+253.0,
+973.0
+],
+"seconds": [
+0.004038289189338684,
+0.015258412808179855
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "fista_restart",
+"products": [
+97.0,
+191.0
+],
+"seconds": [
+0.002713460475206375,
+0.005261383950710297
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "fista_restart_adapted",
+"products": [
+108.0,
+218.0
+],
+"seconds": [
+0.0029407404363155365,
+0.0059599317610263824
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "fixed_step",
+"products": [
+55.0,
+136.0
+],
+"seconds": [
+0.0033170878887176514,
+0.007495984435081482
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "inertial_step_dropped",
+"products": [
+58.0,
+136.0
+],
+"seconds": [
+0.002102937549352646,
+0.004792977124452591
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "lu_mei",
+"products": [
+149.0,
+735.0
+],
+"seconds": [
+0.0040861330926418304,
+0.020177874714136124
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "method3",
+"products": [
+229.0,
+1067.0
+],
+"seconds": [
+0.010373573750257492,
+0.04516690969467163
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "sdi_fbl",
+"products": [
+61.0,
+159.0
+],
+"seconds": [
+0.002491157501935959,
+0.006070766597986221
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "without_first_term",
+"products": [
+88.0,
+208.0
+],
+"seconds": [
+0.0031867772340774536,
+0.0072838738560676575
+]
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "without_second_term",
+"products": [
+450.0,
+1588.0
+],
+"seconds": [
+0.024063415825366974,
+0.09572380408644676
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "adapgm",
+"products": [
+495.0,
+6005.0
+],
+"seconds": [
+0.009106535464525223,
+0.11067593470215797
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "fista_restart",
+"products": [
+128.0,
+549.0
+],
+"seconds": [
+0.0035561546683311462,
+0.016083847731351852
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "fista_restart_adapted",
+"products": [
+144.0,
+532.0
+],
+"seconds": [
+0.003971956670284271,
+0.015503782778978348
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "fixed_step",
+"products": [
+70.0,
+293.0
+],
+"seconds": [
+0.004390772432088852,
+0.01686946675181389
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "inertial_step_dropped",
+"products": [
+66.0,
+257.0
+],
+"seconds": [
+0.0032005682587623596,
+0.01132633164525032
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "lu_mei",
+"products": [
+293.0,
+1097.0
+],
+"seconds": [
+0.009326465427875519,
+0.03488367795944214
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "method3",
+"products": [
+385.0,
+6249.0
+],
+"seconds": [
+0.022168602794408798,
+0.3528705798089504
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "sdi_fbl",
+"products": [
+66.0,
+257.0
+],
+"seconds": [
+0.0028286948800086975,
+0.00997321680188179
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "without_first_term",
+"products": [
+98.0,
+332.0
+],
+"seconds": [
+0.003974825143814087,
+0.01277957484126091
+]
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "without_second_term",
+"products": [
+882.0,
+9362.0
+],
+"seconds": [
+0.04673362895846367,
+0.3669147230684757
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "adapgm",
+"products": [
+397.0,
+6017.0
+],
+"seconds": [
+0.0072762370109558105,
+0.10933282971382141
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "fista_restart",
+"products": [
+122.0,
+399.0
+],
+"seconds": [
+0.003935609012842178,
+0.01336243748664856
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "fista_restart_adapted",
+"products": [
+136.0,
+458.0
+],
+"seconds": [
+0.00443074107170105,
+0.015595175325870514
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "fixed_step",
+"products": [
+65.0,
+277.0
+],
+"seconds": [
+0.003995977342128754,
+0.01614329218864441
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "inertial_step_dropped",
+"products": [
+68.0,
+310.0
+],
+"seconds": [
+0.0029510706663131714,
+0.012324247509241104
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "lu_mei",
+"products": [
+261.0,
+1057.0
+],
+"seconds": [
+0.00837210938334465,
+0.03380491957068443
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "method3",
+"products": [
+303.0,
+6281.0
+],
+"seconds": [
+0.01738496869802475,
+0.3564774803817272
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "sdi_fbl",
+"products": [
+70.0,
+299.0
+],
+"seconds": [
+0.0030120275914669037,
+0.012003820389509201
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "without_first_term",
+"products": [
+106.0,
+378.0
+],
+"seconds": [
+0.0041465237736701965,
+0.014872454106807709
+]
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "without_second_term",
+"products": [
+758.0,
+9388.0
+],
+"seconds": [
+0.040288567543029785,
+0.3803147077560425
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "adapgm",
+"products": [
+539.0,
+6283.0
+],
+"seconds": [
+0.009847726672887802,
+0.11498872935771942
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "fista_restart",
+"products": [
+130.0,
+474.0
+],
+"seconds": [
+0.003579791635274887,
+0.01379399374127388
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "fista_restart_adapted",
+"products": [
+150.0,
+476.0
+],
+"seconds": [
+0.004146728664636612,
+0.013567700982093811
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "fixed_step",
+"products": [
+64.0,
+288.0
+],
+"seconds": [
+0.004015941172838211,
+0.016484025865793228
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "inertial_step_dropped",
+"products": [
+72.0,
+310.0
+],
+"seconds": [
+0.0035418905317783356,
+0.014348898082971573
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "lu_mei",
+"products": [
+291.0,
+1091.0
+],
+"seconds": [
+0.008973434567451477,
+0.033622242510318756
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "method3",
+"products": [
+401.0,
+6531.0
+],
+"seconds": [
+0.022707227617502213,
+0.36619797721505165
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "sdi_fbl",
+"products": [
+72.0,
+298.0
+],
+"seconds": [
+0.003004990518093109,
+0.01170063391327858
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "without_first_term",
+"products": [
+107.0,
+390.0
+],
+"seconds": [
+0.004466816782951355,
+0.015690326690673828
+]
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "without_second_term",
+"products": [
+888.0,
+9690.0
+],
+"seconds": [
+0.046632070094347,
+0.38421453163027763
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "adapgm",
+"products": [
+483.0,
+6247.0
+],
+"seconds": [
+0.008802488446235657,
+0.11452420055866241
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "fista_restart",
+"products": [
+130.0,
+422.0
+],
+"seconds": [
+0.0036149248480796814,
+0.012112297117710114
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "fista_restart_adapted",
+"products": [
+148.0,
+430.0
+],
+"seconds": [
+0.004136770963668823,
+0.012361690402030945
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "fixed_step",
+"products": [
+72.0,
+341.0
+],
+"seconds": [
+0.005201749503612518,
+0.02299579605460167
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "inertial_step_dropped",
+"products": [
+78.0,
+303.0
+],
+"seconds": [
+0.0031794048845767975,
+0.012001976370811462
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "lu_mei",
+"products": [
+293.0,
+1125.0
+],
+"seconds": [
+0.009360186755657196,
+0.03602058067917824
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "method3",
+"products": [
+369.0,
+6505.0
+],
+"seconds": [
+0.02087271586060524,
+0.36036325618624687
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "sdi_fbl",
+"products": [
+81.0,
+333.0
+],
+"seconds": [
+0.003406200557947159,
+0.012918438762426376
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "without_first_term",
+"products": [
+107.0,
+402.0
+],
+"seconds": [
+0.004339449107646942,
+0.015259377658367157
+]
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "without_second_term",
+"products": [
+854.0,
+9706.0
+],
+"seconds": [
+0.0437145009636879,
+0.4148663394153118
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "adapgm",
+"products": [
+465.0,
+5695.0
+],
+"seconds": [
+0.008632924407720566,
+0.10553833469748497
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "fista_restart",
+"products": [
+134.0,
+373.0
+],
+"seconds": [
+0.0036978907883167267,
+0.010818924754858017
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "fista_restart_adapted",
+"products": [
+148.0,
+426.0
+],
+"seconds": [
+0.004129186272621155,
+0.012356080114841461
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "fixed_step",
+"products": [
+70.0,
+288.0
+],
+"seconds": [
+0.005036868155002594,
+0.018492091447114944
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "inertial_step_dropped",
+"products": [
+78.0,
+300.0
+],
+"seconds": [
+0.003167256712913513,
+0.011653479188680649
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "lu_mei",
+"products": [
+269.0,
+1057.0
+],
+"seconds": [
+0.008624028414487839,
+0.033912766724824905
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "method3",
+"products": [
+411.0,
+6301.0
+],
+"seconds": [
+0.023548148572444916,
+0.3534214235842228
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "sdi_fbl",
+"products": [
+78.0,
+300.0
+],
+"seconds": [
+0.003243975341320038,
+0.01171964406967163
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "without_first_term",
+"products": [
+106.0,
+385.0
+],
+"seconds": [
+0.0042656660079956055,
+0.014758966863155365
+]
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "without_second_term",
+"products": [
+828.0,
+9248.0
+],
+"seconds": [
+0.042577117681503296,
+0.369216725230217
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "adapgm",
+"products": [
+329.0,
+5449.0
+],
+"seconds": [
+0.006360102444887161,
+0.1785149984061718
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "fista_restart",
+"products": [
+121.0,
+517.0
+],
+"seconds": [
+0.003489658236503601,
+0.015420742332935333
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "fista_restart_adapted",
+"products": [
+137.0,
+457.0
+],
+"seconds": [
+0.0038398951292037964,
+0.01315077394247055
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "fixed_step",
+"products": [
+62.0,
+286.0
+],
+"seconds": [
+0.003951814025640488,
+0.016589060425758362
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "inertial_step_dropped",
+"products": [
+73.0,
+317.0
+],
+"seconds": [
+0.003082994371652603,
+0.012476775795221329
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "lu_mei",
+"products": [
+247.0,
+1105.0
+],
+"seconds": [
+0.00802198052406311,
+0.035572171211242676
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "method3",
+"products": [
+289.0,
+5797.0
+],
+"seconds": [
+0.01678561046719551,
+0.3231525607407093
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "sdi_fbl",
+"products": [
+69.0,
+287.0
+],
+"seconds": [
+0.0029965192079544067,
+0.011738572269678116
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "without_first_term",
+"products": [
+98.0,
+380.0
+],
+"seconds": [
+0.004065338522195816,
+0.014973364770412445
+]
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "without_second_term",
+"products": [
+664.0,
+8724.0
+],
+"seconds": [
+0.03463486582040787,
+0.34726862981915474
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "adapgm",
+"products": [
+353.0,
+5455.0
+],
+"seconds": [
+0.006604209542274475,
+0.10086839646100998
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "fista_restart",
+"products": [
+122.0,
+414.0
+],
+"seconds": [
+0.003972262144088745,
+0.013776540756225586
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "fista_restart_adapted",
+"products": [
+137.0,
+479.0
+],
+"seconds": [
+0.003783654421567917,
+0.013710781931877136
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "fixed_step",
+"products": [
+60.0,
+261.0
+],
+"seconds": [
+0.0038027018308639526,
+0.015460912138223648
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "inertial_step_dropped",
+"products": [
+68.0,
+294.0
+],
+"seconds": [
+0.002870384603738785,
+0.011325418949127197
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "lu_mei",
+"products": [
+255.0,
+1053.0
+],
+"seconds": [
+0.008097432553768158,
+0.033455729484558105
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "method3",
+"products": [
+267.0,
+5607.0
+],
+"seconds": [
+0.015434693545103073,
+0.3165849670767784
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "sdi_fbl",
+"products": [
+68.0,
+269.0
+],
+"seconds": [
+0.0028555840253829956,
+0.010795436799526215
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "without_first_term",
+"products": [
+98.0,
+368.0
+],
+"seconds": [
+0.00409524142742157,
+0.014572128653526306
+]
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "without_second_term",
+"products": [
+656.0,
+8576.0
+],
+"seconds": [
+0.03373788297176361,
+0.3355042040348053
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "adapgm",
+"products": [
+467.0,
+6123.0
+],
+"seconds": [
+0.00862589105963707,
+0.11238669604063034
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "fista_restart",
+"products": [
+128.0,
+415.0
+],
+"seconds": [
+0.00357736274600029,
+0.012089945375919342
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "fista_restart_adapted",
+"products": [
+148.0,
+444.0
+],
+"seconds": [
+0.004101026803255081,
+0.012818511575460434
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "fixed_step",
+"products": [
+67.0,
+312.0
+],
+"seconds": [
+0.004327405244112015,
+0.01829862967133522
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "inertial_step_dropped",
+"products": [
+85.0,
+331.0
+],
+"seconds": [
+0.0036512278020381927,
+0.013128336519002914
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "lu_mei",
+"products": [
+295.0,
+1567.0
+],
+"seconds": [
+0.009180951863527298,
+0.04888121038675308
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "method3",
+"products": [
+379.0,
+6433.0
+],
+"seconds": [
+0.021186210215091705,
+0.35670315846800804
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "sdi_fbl",
+"products": [
+76.0,
+316.0
+],
+"seconds": [
+0.003135811537504196,
+0.012479983270168304
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "without_first_term",
+"products": [
+103.0,
+383.0
+],
+"seconds": [
+0.004198525100946426,
+0.015191484242677689
+]
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "without_second_term",
+"products": [
+876.0,
+9596.0
+],
+"seconds": [
+0.0484599769115448,
+0.3835650831460953
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "adapgm",
+"products": [
+367.0,
+5583.0
+],
+"seconds": [
+0.006774287670850754,
+0.10159468278288841
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "fista_restart",
+"products": [
+115.0,
+423.0
+],
+"seconds": [
+0.0031704120337963104,
+0.012072034180164337
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "fista_restart_adapted",
+"products": [
+132.0,
+460.0
+],
+"seconds": [
+0.0036406926810741425,
+0.013179987668991089
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "fixed_step",
+"products": [
+64.0,
+308.0
+],
+"seconds": [
+0.0041911788284778595,
+0.018356308341026306
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "inertial_step_dropped",
+"products": [
+70.0,
+279.0
+],
+"seconds": [
+0.003459569066762924,
+0.012674923986196518
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "lu_mei",
+"products": [
+259.0,
+1089.0
+],
+"seconds": [
+0.008120432496070862,
+0.03425145521759987
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "method3",
+"products": [
+267.0,
+5845.0
+],
+"seconds": [
+0.01541171595454216,
+0.32946285605430603
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "sdi_fbl",
+"products": [
+70.0,
+290.0
+],
+"seconds": [
+0.003015488386154175,
+0.011474736034870148
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "without_first_term",
+"products": [
+105.0,
+347.0
+],
+"seconds": [
+0.0041921548545360565,
+0.01373215764760971
+]
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "without_second_term",
+"products": [
+648.0,
+8700.0
+],
+"seconds": [
+0.03442784771323204,
+0.35056136548519135
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "adapgm",
+"products": [
+483.0,
+6291.0
+],
+"seconds": [
+0.00895468145608902,
+0.11560815200209618
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "fista_restart",
+"products": [
+135.0,
+486.0
+],
+"seconds": [
+0.0036958158016204834,
+0.013977259397506714
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "fista_restart_adapted",
+"products": [
+153.0,
+463.0
+],
+"seconds": [
+0.005103226751089096,
+0.0158991739153862
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "fixed_step",
+"products": [
+78.0,
+322.0
+],
+"seconds": [
+0.0048975273966789246,
+0.01870182901620865
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "inertial_step_dropped",
+"products": [
+78.0,
+300.0
+],
+"seconds": [
+0.003940869122743607,
+0.013881418853998184
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "lu_mei",
+"products": [
+301.0,
+1083.0
+],
+"seconds": [
+0.010660212486982346,
+0.0385332927107811
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "method3",
+"products": [
+373.0,
+6507.0
+],
+"seconds": [
+0.02156693860888481,
+0.36783477291464806
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "sdi_fbl",
+"products": [
+78.0,
+300.0
+],
+"seconds": [
+0.0033729448914527893,
+0.011849809437990189
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "without_first_term",
+"products": [
+118.0,
+392.0
+],
+"seconds": [
+0.00472467765212059,
+0.01520012691617012
+]
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "without_second_term",
+"products": [
+898.0,
+9798.0
+],
+"seconds": [
+0.04666842520236969,
+0.37996432930231094
+]
+}
+]

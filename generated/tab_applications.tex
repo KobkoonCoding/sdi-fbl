@@ -1,0 +1,13 @@
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Breast cancer} & \multicolumn{2}{c}{Diabetes} & \multicolumn{2}{c}{Liver} & \multicolumn{2}{c}{Deblurring}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Method & $10^{-3}$ & $10^{-6}$ & $10^{-3}$ & $10^{-6}$ & $10^{-3}$ & $10^{-6}$ & $10^{-3}$ & $10^{-6}$\\
+\midrule
+SDI-FBL & \textbf{629} & \textbf{1178.5} & \textbf{418.5} & \textbf{826.5} & \textbf{1456} & \textbf{2637} & 79 & \textbf{136}\\
+FISTA with restart & 1803 & 4436 & 1014 & 2916.5 & 5207.5 & -- & \textbf{56} & 165.5\\
+adaPGM & -- & -- & -- & -- & -- & -- & 99 & 462\\
+Lu and Mei & 2692 & -- & 1291 & -- & 4986 & -- & 153 & 4892\\
+Method~3 & -- & -- & -- & -- & -- & -- & 263 & 1178\\
+\bottomrule
+\end{tabular}

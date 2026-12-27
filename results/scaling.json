@@ -1,0 +1,4430 @@
+[
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "fista_restart",
+"products": [
+129.0,
+274.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "fista_restart",
+"products": [
+93.0,
+224.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "fixed_step",
+"products": [
+2582.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "fixed_step",
+"products": [
+57.0,
+166.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "sdi_fbl",
+"products": [
+58.0,
+210.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+0
+],
+"method": "sdi_fbl",
+"products": [
+60.0,
+153.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "fista_restart",
+"products": [
+135.0,
+309.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "fista_restart",
+"products": [
+85.0,
+242.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "fixed_step",
+"products": [
+1711.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "fixed_step",
+"products": [
+65.0,
+196.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "sdi_fbl",
+"products": [
+60.0,
+194.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+1
+],
+"method": "sdi_fbl",
+"products": [
+75.0,
+192.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "fista_restart",
+"products": [
+145.0,
+335.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "fista_restart",
+"products": [
+81.0,
+285.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "fixed_step",
+"products": [
+1412.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "fixed_step",
+"products": [
+60.0,
+246.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "sdi_fbl",
+"products": [
+67.0,
+244.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+2
+],
+"method": "sdi_fbl",
+"products": [
+65.0,
+248.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "fista_restart",
+"products": [
+121.0,
+293.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "fista_restart",
+"products": [
+80.0,
+268.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "fixed_step",
+"products": [
+1322.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "fixed_step",
+"products": [
+66.0,
+238.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "sdi_fbl",
+"products": [
+65.0,
+236.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"camera",
+3
+],
+"method": "sdi_fbl",
+"products": [
+70.0,
+213.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "fista_restart",
+"products": [
+101.0,
+225.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "fista_restart",
+"products": [
+70.0,
+178.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "fixed_step",
+"products": [
+1602.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "fixed_step",
+"products": [
+51.0,
+131.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "sdi_fbl",
+"products": [
+50.0,
+155.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"coins",
+0
+],
+"method": "sdi_fbl",
+"products": [
+55.0,
+123.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "fista_restart",
+"products": [
+97.0,
+211.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "fista_restart",
+"products": [
+62.0,
+179.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "fixed_step",
+"products": [
+905.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "fixed_step",
+"products": [
+50.0,
+131.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "sdi_fbl",
+"products": [
+43.0,
+126.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"deblur",
+"coins",
+1
+],
+"method": "sdi_fbl",
+"products": [
+46.0,
+143.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "fista_restart",
+"products": [
+879.0,
+2885.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "fista_restart",
+"products": [
+893.0,
+2914.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "fixed_step",
+"products": [
+472.0,
+1046.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "fixed_step",
+"products": [
+573.0,
+4568.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "sdi_fbl",
+"products": [
+341.0,
+798.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+0,
+101
+],
+"method": "sdi_fbl",
+"products": [
+393.0,
+742.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "fista_restart",
+"products": [
+828.0,
+2091.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "fista_restart",
+"products": [
+842.0,
+2475.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "fixed_step",
+"products": [
+247.0,
+903.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "fixed_step",
+"products": [
+362.0,
+4337.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "sdi_fbl",
+"products": [
+273.0,
+693.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+1,
+101
+],
+"method": "sdi_fbl",
+"products": [
+238.0,
+717.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "fista_restart",
+"products": [
+845.0,
+2030.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "fista_restart",
+"products": [
+858.0,
+2042.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "fixed_step",
+"products": [
+437.0,
+922.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "fixed_step",
+"products": [
+366.0,
+3656.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "sdi_fbl",
+"products": [
+325.0,
+616.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+2,
+101
+],
+"method": "sdi_fbl",
+"products": [
+358.0,
+654.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "fista_restart",
+"products": [
+939.0,
+2816.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "fista_restart",
+"products": [
+950.0,
+2827.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "fixed_step",
+"products": [
+457.0,
+1602.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "fixed_step",
+"products": [
+327.0,
+3738.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "sdi_fbl",
+"products": [
+383.0,
+831.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+3,
+101
+],
+"method": "sdi_fbl",
+"products": [
+423.0,
+909.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "fista_restart",
+"products": [
+1107.0,
+3334.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "fista_restart",
+"products": [
+1131.0,
+3341.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "fixed_step",
+"products": [
+470.0,
+1047.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "fixed_step",
+"products": [
+758.0,
+2649.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "sdi_fbl",
+"products": [
+396.0,
+903.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+4,
+101
+],
+"method": "sdi_fbl",
+"products": [
+462.0,
+885.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "fista_restart",
+"products": [
+779.0,
+2120.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "fista_restart",
+"products": [
+792.0,
+2132.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "fixed_step",
+"products": [
+355.0,
+716.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "fixed_step",
+"products": [
+602.0,
+6628.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "sdi_fbl",
+"products": [
+352.0,
+697.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+5,
+101
+],
+"method": "sdi_fbl",
+"products": [
+355.0,
+663.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "fista_restart",
+"products": [
+967.0,
+2460.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "fista_restart",
+"products": [
+965.0,
+2452.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "fixed_step",
+"products": [
+501.0,
+986.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "fixed_step",
+"products": [
+517.0,
+2607.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "sdi_fbl",
+"products": [
+351.0,
+727.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+6,
+101
+],
+"method": "sdi_fbl",
+"products": [
+324.0,
+664.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "fista_restart",
+"products": [
+1058.0,
+2786.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "fista_restart",
+"products": [
+1080.0,
+2691.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "fixed_step",
+"products": [
+529.0,
+1419.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "fixed_step",
+"products": [
+807.0,
+4769.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "sdi_fbl",
+"products": [
+375.0,
+757.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+7,
+101
+],
+"method": "sdi_fbl",
+"products": [
+333.0,
+744.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "fista_restart",
+"products": [
+815.0,
+2707.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "fista_restart",
+"products": [
+832.0,
+2687.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "fixed_step",
+"products": [
+339.0,
+882.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "fixed_step",
+"products": [
+436.0,
+2698.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "sdi_fbl",
+"products": [
+318.0,
+743.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+8,
+101
+],
+"method": "sdi_fbl",
+"products": [
+304.0,
+693.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "fista_restart",
+"products": [
+881.0,
+2318.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "fista_restart",
+"products": [
+895.0,
+2306.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "fixed_step",
+"products": [
+442.0,
+1034.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "fixed_step",
+"products": [
+559.0,
+4920.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "sdi_fbl",
+"products": [
+440.0,
+765.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"diabetes",
+9,
+101
+],
+"method": "sdi_fbl",
+"products": [
+306.0,
+708.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "fista_restart",
+"products": [
+4694.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "fista_restart",
+"products": [
+4714.0,
+null
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "fixed_step",
+"products": [
+2096.0,
+4186.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "fixed_step",
+"products": [
+2149.0,
+3929.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1080.0,
+3078.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+0,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1286.0,
+2986.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "fista_restart",
+"products": [
+7448.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "fista_restart",
+"products": [
+7490.0,
+null
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "fixed_step",
+"products": [
+3373.0,
+4169.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "fixed_step",
+"products": [
+3034.0,
+5192.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "sdi_fbl",
+"products": [
+2101.0,
+2734.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+1,
+101
+],
+"method": "sdi_fbl",
+"products": [
+2120.0,
+2705.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "fista_restart",
+"products": [
+4717.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "fista_restart",
+"products": [
+4685.0,
+null
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "fixed_step",
+"products": [
+2200.0,
+4744.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "fixed_step",
+"products": [
+2657.0,
+5752.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1347.0,
+3404.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+2,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1351.0,
+3364.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "fista_restart",
+"products": [
+5003.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "fista_restart",
+"products": [
+5004.0,
+null
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "fixed_step",
+"products": [
+1929.0,
+3922.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "fixed_step",
+"products": [
+2774.0,
+5473.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1420.0,
+3327.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+3,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1614.0,
+3691.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "fista_restart",
+"products": [
+4453.0,
+9181.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "fista_restart",
+"products": [
+4471.0,
+9183.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "fixed_step",
+"products": [
+2823.0,
+3934.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "fixed_step",
+"products": [
+2029.0,
+3601.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1393.0,
+2465.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+4,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1294.0,
+2256.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "fista_restart",
+"products": [
+5561.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "fista_restart",
+"products": [
+5422.0,
+null
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "fixed_step",
+"products": [
+2934.0,
+4647.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "fixed_step",
+"products": [
+2931.0,
+5801.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1696.0,
+2903.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+5,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1872.0,
+3034.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "fista_restart",
+"products": [
+7670.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "fista_restart",
+"products": [
+7710.0,
+null
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "fixed_step",
+"products": [
+5218.0,
+6347.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "fixed_step",
+"products": [
+5039.0,
+7099.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "sdi_fbl",
+"products": [
+2719.0,
+4155.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+6,
+101
+],
+"method": "sdi_fbl",
+"products": [
+2931.0,
+4723.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "fista_restart",
+"products": [
+4073.0,
+9425.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "fista_restart",
+"products": [
+4107.0,
+9478.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "fixed_step",
+"products": [
+2122.0,
+3506.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "fixed_step",
+"products": [
+2695.0,
+4542.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1218.0,
+2524.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+7,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1311.0,
+2545.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "fista_restart",
+"products": [
+5698.0,
+null
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "fista_restart",
+"products": [
+5148.0,
+null
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "fixed_step",
+"products": [
+2886.0,
+4281.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "fixed_step",
+"products": [
+3049.0,
+4736.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1578.0,
+2560.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+8,
+101
+],
+"method": "sdi_fbl",
+"products": [
+1856.0,
+2905.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "fista_restart",
+"products": [
+3061.0,
+8339.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "fista_restart",
+"products": [
+2775.0,
+7941.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "fixed_step",
+"products": [
+1795.0,
+2727.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "fixed_step",
+"products": [
+1768.0,
+3330.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "sdi_fbl",
+"products": [
+807.0,
+1745.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"ilpd",
+9,
+101
+],
+"method": "sdi_fbl",
+"products": [
+863.0,
+2009.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "fista_restart",
+"products": [
+2604.0,
+4770.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "fista_restart",
+"products": [
+2613.0,
+4786.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "fixed_step",
+"products": [
+1762.0,
+2621.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "fixed_step",
+"products": [
+733.0,
+1387.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "sdi_fbl",
+"products": [
+679.0,
+1317.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+0,
+101
+],
+"method": "sdi_fbl",
+"products": [
+735.0,
+1183.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "fista_restart",
+"products": [
+1553.0,
+6283.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "fista_restart",
+"products": [
+1380.0,
+6320.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "fixed_step",
+"products": [
+876.0,
+1640.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "fixed_step",
+"products": [
+515.0,
+1130.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "sdi_fbl",
+"products": [
+518.0,
+1017.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+1,
+101
+],
+"method": "sdi_fbl",
+"products": [
+528.0,
+1130.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "fista_restart",
+"products": [
+1419.0,
+6183.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "fista_restart",
+"products": [
+1488.0,
+6335.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "fixed_step",
+"products": [
+700.0,
+2998.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "fixed_step",
+"products": [
+440.0,
+1455.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "sdi_fbl",
+"products": [
+670.0,
+1642.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+2,
+101
+],
+"method": "sdi_fbl",
+"products": [
+616.0,
+1693.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "fista_restart",
+"products": [
+2152.0,
+5826.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "fista_restart",
+"products": [
+1862.0,
+5517.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "fixed_step",
+"products": [
+1286.0,
+2335.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "fixed_step",
+"products": [
+640.0,
+1435.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "sdi_fbl",
+"products": [
+630.0,
+1436.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+3,
+101
+],
+"method": "sdi_fbl",
+"products": [
+443.0,
+1085.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "fista_restart",
+"products": [
+2319.0,
+5416.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "fista_restart",
+"products": [
+2360.0,
+5460.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "fixed_step",
+"products": [
+1616.0,
+3536.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "fixed_step",
+"products": [
+553.0,
+1757.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "sdi_fbl",
+"products": [
+718.0,
+1547.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+4,
+101
+],
+"method": "sdi_fbl",
+"products": [
+702.0,
+1287.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "fista_restart",
+"products": [
+2066.0,
+5071.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "fista_restart",
+"products": [
+2071.0,
+5075.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "fixed_step",
+"products": [
+1417.0,
+2192.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "fixed_step",
+"products": [
+556.0,
+1073.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "sdi_fbl",
+"products": [
+577.0,
+1343.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+5,
+101
+],
+"method": "sdi_fbl",
+"products": [
+577.0,
+1252.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "fista_restart",
+"products": [
+2425.0,
+4782.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "fista_restart",
+"products": [
+2444.0,
+4118.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "fixed_step",
+"products": [
+1394.0,
+2851.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "fixed_step",
+"products": [
+945.0,
+1637.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "sdi_fbl",
+"products": [
+782.0,
+1301.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+6,
+101
+],
+"method": "sdi_fbl",
+"products": [
+886.0,
+1499.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "fista_restart",
+"products": [
+1902.0,
+6940.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "fista_restart",
+"products": [
+2168.0,
+7265.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "fixed_step",
+"products": [
+1260.0,
+3178.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "fixed_step",
+"products": [
+528.0,
+1753.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "sdi_fbl",
+"products": [
+658.0,
+1837.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+7,
+101
+],
+"method": "sdi_fbl",
+"products": [
+650.0,
+1882.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "fista_restart",
+"products": [
+2091.0,
+5255.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "fista_restart",
+"products": [
+2120.0,
+5689.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "fixed_step",
+"products": [
+1313.0,
+2598.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "fixed_step",
+"products": [
+661.0,
+1608.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "sdi_fbl",
+"products": [
+686.0,
+1435.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+8,
+101
+],
+"method": "sdi_fbl",
+"products": [
+620.0,
+1297.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "fista_restart",
+"products": [
+2546.0,
+5237.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "fista_restart",
+"products": [
+2544.0,
+5180.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "fixed_step",
+"products": [
+1594.0,
+2451.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "fixed_step",
+"products": [
+618.0,
+1452.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "sdi_fbl",
+"products": [
+654.0,
+1325.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"exp",
+"wdbc",
+9,
+101
+],
+"method": "sdi_fbl",
+"products": [
+767.0,
+1308.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "fista_restart",
+"products": [
+86.0,
+196.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "fista_restart",
+"products": [
+101.0,
+202.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "fixed_step",
+"products": [
+57.0,
+152.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "fixed_step",
+"products": [
+55.0,
+424.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "sdi_fbl",
+"products": [
+51.0,
+135.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+110
+],
+"method": "sdi_fbl",
+"products": [
+53.0,
+137.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "fista_restart",
+"products": [
+90.0,
+193.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "fista_restart",
+"products": [
+99.0,
+203.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "fixed_step",
+"products": [
+52.0,
+157.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "fixed_step",
+"products": [
+45.0,
+251.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+140.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+111
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+145.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "fista_restart",
+"products": [
+92.0,
+206.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "fista_restart",
+"products": [
+104.0,
+205.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "fixed_step",
+"products": [
+52.0,
+136.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "fixed_step",
+"products": [
+59.0,
+274.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+138.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+112
+],
+"method": "sdi_fbl",
+"products": [
+49.0,
+144.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "fista_restart",
+"products": [
+92.0,
+201.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "fista_restart",
+"products": [
+103.0,
+207.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "fixed_step",
+"products": [
+57.0,
+152.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "fixed_step",
+"products": [
+57.0,
+255.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "sdi_fbl",
+"products": [
+53.0,
+164.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+113
+],
+"method": "sdi_fbl",
+"products": [
+54.0,
+157.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "fista_restart",
+"products": [
+95.0,
+198.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "fista_restart",
+"products": [
+106.0,
+209.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "fixed_step",
+"products": [
+60.0,
+156.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "fixed_step",
+"products": [
+51.0,
+257.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "sdi_fbl",
+"products": [
+53.0,
+145.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+114
+],
+"method": "sdi_fbl",
+"products": [
+51.0,
+137.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "fista_restart",
+"products": [
+86.0,
+193.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "fista_restart",
+"products": [
+97.0,
+203.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "fixed_step",
+"products": [
+50.0,
+143.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "fixed_step",
+"products": [
+48.0,
+250.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "sdi_fbl",
+"products": [
+47.0,
+119.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+115
+],
+"method": "sdi_fbl",
+"products": [
+49.0,
+111.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "fista_restart",
+"products": [
+84.0,
+195.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "fista_restart",
+"products": [
+95.0,
+198.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "fixed_step",
+"products": [
+52.0,
+160.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "fixed_step",
+"products": [
+49.0,
+254.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+128.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+116
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+130.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "fista_restart",
+"products": [
+90.0,
+181.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "fista_restart",
+"products": [
+101.0,
+200.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "fixed_step",
+"products": [
+52.0,
+150.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "fixed_step",
+"products": [
+57.0,
+278.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "sdi_fbl",
+"products": [
+48.0,
+131.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+117
+],
+"method": "sdi_fbl",
+"products": [
+51.0,
+140.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "fista_restart",
+"products": [
+82.0,
+180.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "fista_restart",
+"products": [
+99.0,
+203.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "fixed_step",
+"products": [
+54.0,
+156.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "fixed_step",
+"products": [
+50.0,
+249.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "sdi_fbl",
+"products": [
+53.0,
+143.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+118
+],
+"method": "sdi_fbl",
+"products": [
+51.0,
+153.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "fista_restart",
+"products": [
+92.0,
+216.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "fista_restart",
+"products": [
+103.0,
+226.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "fixed_step",
+"products": [
+62.0,
+158.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "fixed_step",
+"products": [
+64.0,
+255.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "sdi_fbl",
+"products": [
+56.0,
+141.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2",
+119
+],
+"method": "sdi_fbl",
+"products": [
+56.0,
+141.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "fista_restart",
+"products": [
+124.0,
+518.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "fista_restart",
+"products": [
+141.0,
+563.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "fixed_step",
+"products": [
+74.0,
+298.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "fixed_step",
+"products": [
+78.0,
+494.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "sdi_fbl",
+"products": [
+71.0,
+256.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+110
+],
+"method": "sdi_fbl",
+"products": [
+71.0,
+263.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "fista_restart",
+"products": [
+119.0,
+404.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "fista_restart",
+"products": [
+128.0,
+409.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "fixed_step",
+"products": [
+72.0,
+281.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "fixed_step",
+"products": [
+73.0,
+548.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "sdi_fbl",
+"products": [
+71.0,
+293.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+111
+],
+"method": "sdi_fbl",
+"products": [
+70.0,
+279.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "fista_restart",
+"products": [
+126.0,
+487.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "fista_restart",
+"products": [
+137.0,
+491.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "fixed_step",
+"products": [
+72.0,
+312.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "fixed_step",
+"products": [
+72.0,
+519.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "sdi_fbl",
+"products": [
+71.0,
+300.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+112
+],
+"method": "sdi_fbl",
+"products": [
+80.0,
+314.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "fista_restart",
+"products": [
+130.0,
+447.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "fista_restart",
+"products": [
+139.0,
+440.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "fixed_step",
+"products": [
+76.0,
+301.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "fixed_step",
+"products": [
+79.0,
+558.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "sdi_fbl",
+"products": [
+78.0,
+328.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+113
+],
+"method": "sdi_fbl",
+"products": [
+73.0,
+306.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "fista_restart",
+"products": [
+130.0,
+362.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "fista_restart",
+"products": [
+141.0,
+381.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "fixed_step",
+"products": [
+79.0,
+328.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "fixed_step",
+"products": [
+76.0,
+574.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "sdi_fbl",
+"products": [
+77.0,
+284.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+114
+],
+"method": "sdi_fbl",
+"products": [
+77.0,
+283.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "fista_restart",
+"products": [
+111.0,
+500.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "fista_restart",
+"products": [
+124.0,
+537.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "fixed_step",
+"products": [
+65.0,
+308.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "fixed_step",
+"products": [
+66.0,
+524.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "sdi_fbl",
+"products": [
+66.0,
+281.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+115
+],
+"method": "sdi_fbl",
+"products": [
+66.0,
+267.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "fista_restart",
+"products": [
+115.0,
+401.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "fista_restart",
+"products": [
+126.0,
+414.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "fixed_step",
+"products": [
+67.0,
+335.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "fixed_step",
+"products": [
+69.0,
+400.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "sdi_fbl",
+"products": [
+65.0,
+281.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+116
+],
+"method": "sdi_fbl",
+"products": [
+67.0,
+279.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "fista_restart",
+"products": [
+128.0,
+429.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "fista_restart",
+"products": [
+137.0,
+427.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "fixed_step",
+"products": [
+79.0,
+359.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "fixed_step",
+"products": [
+88.0,
+489.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "sdi_fbl",
+"products": [
+73.0,
+330.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+117
+],
+"method": "sdi_fbl",
+"products": [
+75.0,
+314.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "fista_restart",
+"products": [
+113.0,
+401.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "fista_restart",
+"products": [
+126.0,
+416.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "fixed_step",
+"products": [
+74.0,
+336.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "fixed_step",
+"products": [
+67.0,
+477.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "sdi_fbl",
+"products": [
+66.0,
+279.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+118
+],
+"method": "sdi_fbl",
+"products": [
+73.0,
+293.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "fista_restart",
+"products": [
+128.0,
+461.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "fista_restart",
+"products": [
+139.0,
+461.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "fixed_step",
+"products": [
+79.0,
+319.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "fixed_step",
+"products": [
+81.0,
+487.0
+],
+"factor": 100.0
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "sdi_fbl",
+"products": [
+82.0,
+296.0
+],
+"factor": 0.01
+},
+{
+"instance": [
+"l2hard",
+119
+],
+"method": "sdi_fbl",
+"products": [
+88.0,
+298.0
+],
+"factor": 100.0
+}
+]
